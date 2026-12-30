@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/categoriestab.tsx","./src/components/categoryicon.tsx","./src/components/dashboardtab.tsx","./src/components/manualtab.tsx","./src/components/scantab.tsx","./src/data/defaults.ts","./src/services/db.ts","./src/services/supabase.ts","./src/utils/classifier.ts"],"version":"5.9.3"}
